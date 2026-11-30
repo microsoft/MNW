@@ -9,9 +9,9 @@
 
 ## 📣 Announcements
 
-### V 2.0: Update alert! We updated our dataset! - [spring update April 2026]
+### V 3.0: Update alert! We updated our dataset! - [Fall update November 2026]
 
-🆕 **NEW!** You can now browse and take a peek at our dataset on the navigator: https://microsoft.github.io/MNW/
+🆕 You can now browse and take a peek at our dataset on the navigator: https://microsoft.github.io/MNW/
 
 
 
