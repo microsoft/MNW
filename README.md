@@ -37,7 +37,7 @@ We must recognize that too often, the performance of detectors, â€˜in the wildâ€
 
 **Founding collaborators:**
 - Microsoft AI for Good Lab: https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/ 
-- Northwestern University Mc Cormick School of engineering: https://www.mccormick.northwestern.edu/computer-science/ 
+- Northwestern Security and AI Lab: https://www.nsail.northwestern.edu/
 - Witness: https://www.witness.org/ 
 
 
